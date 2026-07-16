@@ -257,12 +257,14 @@ original project attribution.
 
 ## Repositories
 
-- [Grrrls1/SDT](https://github.com/Grrrls1/SDT): SDT fork with Franka dataset
-  building, differentiable rendering, and delta-z trajectory training.
-- [Grrrls1/CalliRewrite](https://github.com/Grrrls1/CalliRewrite):
-  CalliRewrite fork for NPZ simulation / execution integration.
-- [Grrrls1/FrankaCalligraphy](https://github.com/Grrrls1/FrankaCalligraphy):
-  Franka handwriting capture and filtering repository.
+This pipeline is split across three repositories. The links below point to the
+branches used by this workflow:
+
+| Module | Repository / Branch | Role |
+| --- | --- | --- |
+| Capture | [Grrrls1/FrankaCalligraphy `main`](https://github.com/Grrrls1/FrankaCalligraphy/tree/main) | Franka handwriting capture, hand-eye calibration, and trajectory filtering. |
+| Generation | [Grrrls1/SDT `franka-delta-z-renderer`](https://github.com/Grrrls1/SDT/tree/franka-delta-z-renderer) | SDT fork with Franka LMDB building, differentiable rendering, and delta-z trajectory training. |
+| Simulation / Execution | [Grrrls1/CalliRewrite `sdt-franka-integration`](https://github.com/Grrrls1/CalliRewrite/tree/sdt-franka-integration) | CalliRewrite fork for SDT NPZ conversion, MuJoCo simulation, and robot execution integration. |
 
 ## Notes on Publishing to GitHub
 
